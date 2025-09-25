@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Projeleri Detayları - [Adınız Soyadınız]</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html#hakkimda">Hakkımda</a></li>
+                <li><a href="index.html#projeler" class="geri-don-butonu">Projeler</a></li>
+                <li><a href="index.html#iletisim">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="proje-detay">
+            <h1>Excel Dashboard Projeleri</h1>
+            <div class="detay-icerik">
+                <p>Çeşitli otomobil markalarının detaylı analizini içeren satıcılara ve bölgelere göre detaylandırılmış satış performansı raporu. </p>
+                
+                <div class="dashboard-karti">
+                    <h3>Satış ve Pazarlama Dashboardları</h3>
+                    
+                    <div class="slider-kapsayici"id="slider1">
+                        <button class="slider-butonu onceki" onclick="slaytGecis('slider1', -1)">&#10094;</button>
+                        <button class="slider-butonu sonraki" onclick="slaytGecis('slider1', 1)">&#10095;</button>
+
+                        <div class="slaytlar">
+                            <img src="dashboard1.png" alt="Satış Performansı Dashboardu" class="dashboard-resmi">
+                        </div>
+                        <div class="slaytlar">
+                            <img src="dashboard2.png" alt="Pazarlama Kampanyası Analiz Dashboardu" class="dashboard-resmi">
+                        </div>
+                        <div class="slaytlar">
+                            <img src="dashboard3.png" alt="Operasyonel Verimlilik Dashboardu" class="dashboard-resmi">
+                        </div>
+                        
+                    </div>
+                    
+                    <p>Bu dashboardlar, aylık satış rakamlarını, en çok satan ürünleri ve bölgesel satış performansını interaktif bir şekilde gösterir. Kullanıcıların veriyi filtrelemesine olanak tanır.</p>
+                </div>                
+
+                <div class="dashboard-karti">
+                    <h3>Bisiklet Satış Dashboardu</h3>
+                    <div class="slider-kapsayici" id="slider2">
+                        <button class="slider-butonu onceki" onclick="slaytGecis('slider2', -1)">&#10094;</button>
+                        <button class="slider-butonu sonraki" onclick="slaytGecis('slider2', 1)">&#10095;</button>
+
+                        <div class="slaytlar">
+                            <img src="dashboard4.png" alt="Pazarlama Kampanyası Analiz Dashboardu" class="dashboard-resmi">
+                        </div>
+                        <div class="slaytlar">
+                            <img src="dashboard5.png" alt="Operasyonel Verimlilik Dashboardu" class="dashboard-resmi">
+                        </div>
+                    </div>
+                    <p>Bu dashboard, evlilik durumuna bakarak , eğitim düzeyine ,  yaşanılan bölgeye ve araba sayısına göre çeşitli grafiklerle analizleri interaktif bir şekilde aktarır. Kullanıcıların veriyi filtrelemesine olanak tanır.</p>
+                </div>
+            </div>
+
+            <a href="index.html#projeler" class="geri-don-butonu">Projelerime Geri Dön</a>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Fatih Ocak. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
